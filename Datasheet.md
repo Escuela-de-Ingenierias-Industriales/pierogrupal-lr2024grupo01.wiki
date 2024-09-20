@@ -18,4 +18,4 @@ Características de Arduino MEGA 2560
 
 Alimentar con pilas por el pin Vin. Si queremos usar el pin 5V, tienen que entrar 5V no más.
 Sensor de batería a entrada analógica, láseres a entrada i2c (scl, sda, d21, d20), LED a ??
-Motores: actuación(línea digital, PWM: D0-D13, 2 por motor como mucho), para sensorizar(encoder) pines D18-D21 y D2 y D3. Alimentación motor: 2 cables 12V, Alimentación encoders: 2 cables 5V.
+Motores: actuación(línea digital, PWM: D0-D13, 2 por motor como mucho), para sensorizar(encoder) pines D18-D21 y D2 y D3. Alimentación motor: 2 cables 12V, Alimentación encoders: 2 cables 5V, encoders(efecto hall): otros 2 cables.
