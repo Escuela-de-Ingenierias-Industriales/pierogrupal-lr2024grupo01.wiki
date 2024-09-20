@@ -15,3 +15,5 @@ Características de Arduino MEGA 2560
 •	SRAM: 8 KB
 •	EEPROM: 4 KB
 •	Velocidad de reloj: 16 MHz
+
+Alimentar con pilas por el pin Vin.
