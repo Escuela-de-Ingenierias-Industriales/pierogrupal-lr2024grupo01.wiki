@@ -1,0 +1,2 @@
+Welcome to the pierogrupal-lr2024grupo01 wiki!
+Buenasssssssssssssssssssss
