@@ -1,0 +1,1 @@
+mingw compilador C estándar
