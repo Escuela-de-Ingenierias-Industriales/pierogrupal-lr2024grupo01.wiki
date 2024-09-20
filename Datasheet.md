@@ -16,4 +16,4 @@ Características de Arduino MEGA 2560
 •	EEPROM: 4 KB
 •	Velocidad de reloj: 16 MHz
 
-Alimentar con pilas por el pin Vin.
+Alimentar con pilas por el pin Vin. Por el pin 5V tienen que entrar 5V no más.
