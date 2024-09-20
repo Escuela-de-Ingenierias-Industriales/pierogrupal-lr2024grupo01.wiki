@@ -1,0 +1,17 @@
+**Información relevante arduino**
+![image](https://github.com/user-attachments/assets/624d45b7-01af-41be-a969-afa861067bd7)
+![image](https://github.com/user-attachments/assets/108f2527-ea67-4b91-a194-7f84fff2e115)
+![image](https://github.com/user-attachments/assets/c29cbaac-221b-43c5-8f94-435e5430be4e)
+Características de Arduino MEGA 2560
+•	Microcontrolador: ATmega2560
+•	Tensión de alimentación: 5V
+•	Tensión de entrada recomendada: 7-12V
+•	Límite de entrada: 6-20V
+•	Pines digitales: 54 (14 con PWM)
+•	Entradas analógicas: 16
+•	Corriente máxima por pin: 40 mA
+•	Corriente máxima para el pin 3.3V: 50 mA
+•	Memoria flash: 256 KB
+•	SRAM: 8 KB
+•	EEPROM: 4 KB
+•	Velocidad de reloj: 16 MHz
