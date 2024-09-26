@@ -21,3 +21,24 @@ L298:
 Arduino:
 
 [atmega2560 (2).pdf](https://github.com/user-attachments/files/17090495/atmega2560.2.pdf)
+
+
+Voltaje sensor:
+
+Conexionado:
+
+Pin (-): a masa (GND) del Arduino
+Pin (S): a una entrada analógica del Arduino
+Pin (+): No se conecta (en caso de conectarlo no tiene efecto).
+
+Display:
+
+Descripción
+Voltímetro autoalimentado modelo (DSN-DVM-368) para indicación sencilla de la tensión continua. Admite tensiones de entre 4,5V y 30V. Se alimenta desde la misma tensión que mide (conexión a 2hilos), por lo que no necesita una conexión específica para ello.
+
+Display indicador en color rojo.
+Punto decimal con ajuste automático.
+Dimensiones tremendamente compactas, tan sólo 22x13x8 mm.
+La velocidad de medición es de 200ms aproximadamente.
+Resolución: 1% (+/- 1 dígito).
+Longitud del cable: 150mm aproximadamente.
