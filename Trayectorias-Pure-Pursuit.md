@@ -7,7 +7,7 @@ Para ello se hará uso de los controles de velocidad lineal y angular hechos pre
 
 ## Esquema
 
-![image](https://github.com/user-attachments/assets/0c1dc8bd-527f-478d-b9eb-254d6b509aff)
+![image](https://github.com/user-attachments/assets/51551fe6-160a-4a83-ada3-748e77a7a891)
 
 Como se puede ver en la imagen tenemos el esquema de control de velocidad al que se le añaden dos bloques que son los siguientes:
 
