@@ -16,7 +16,7 @@ Como se puede ver en este esquema se ha añadida un controlador que será el que
 
 Para el controlador se ha usado un tipo P, procurando conseguir una respuesta suficientemente eficaz y sin overshoot para conseguir unos giros rápidos y fluidos, sin ser la velocidad demasiado excesiva. Los parámetros de este controlador son los siguiente:
 
-<img src="https://github.com/user-attachments/assets/9d685cbf-fa51-490d-a088-5d52b660fd7c" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/c3cee01a-0164-47e2-b28e-26ee83433717" alt="1" width="600">
 
 
 Obteniendo la siguiente respuesta ideal:
