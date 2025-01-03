@@ -14,7 +14,7 @@ Como se puede ver el esquema es muy similar al usado en el PurePursuit, salvo qu
 
 ![image](https://github.com/user-attachments/assets/904e0574-a152-4207-b587-07a138c8dab0)
 
-Como se puede ver este bloque tendrá como entradas la pose y las medidas de los [sensores](Piero-esquiva-obstáculossensores) y tendrá como salidas las velocidades lineal y angular, además de la señal de control previamente comentada.
+Como se puede ver este bloque tendrá como entradas la pose y las medidas de los [sensores](Piero-esquiva-obstáculos#sensores) y tendrá como salidas las velocidades lineal y angular, además de la señal de control previamente comentada.
 
 El diagrama de estados de este bloque es el siguiente:
 
