@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/9a3ad969-323e-462a-889a-37517a88e42b)
+
 # Primera trayectoria.
 ## Introducción.
 Para realizar nuestra primera trayectoria vamos a realizar un control del Piero en velocidad, para posteriormente asignarle un conjunto de señales de velocidad con las que salir de la habitación. 
