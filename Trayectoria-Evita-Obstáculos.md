@@ -6,7 +6,7 @@ En este modelo se usará el modelo de PurePursuit realizado en el apartado anter
 
 El esquema empleado será el siguiente:
 
-![image](https://github.com/user-attachments/assets/bc638210-11dc-4da2-b611-7343602a6a70)
+![image](https://github.com/user-attachments/assets/5ecfdcd7-4ed3-4587-b98a-037fb348bf0f)
 
 Como se puede ver el esquema es muy similar al usado en el PurePursuit, salvo que se le añadirá a este un bloque que actuará cuando se detecte un obstáculo por los sensores, enviando una señal de control para que solo se lean las velocidades enviadas por este bloque cuando se detecten obstáculos.
  
