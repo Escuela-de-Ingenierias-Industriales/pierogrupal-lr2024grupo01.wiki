@@ -31,8 +31,7 @@ Como se puede observar con un controlador tipo P parece suficiente para tener un
 
 En este bloque se buscará seguir una trayectoria deseada, usando para ello un control de velocidad lineal y orientación, el proceso seguido sería al siguiente:
 
-
-<img src="https://github.com/user-attachments/assets/c9b4f014-370f-402d-8716-00ddbef057af" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/98739c4c-1181-4ec9-902c-71953165dcf5" alt="1" width="600">
 
 Como se puede ver las salidas de este bloque vendrían dadas por el estado en el que se encuentre, siendo estas velocidad lineal y orientación.
 
