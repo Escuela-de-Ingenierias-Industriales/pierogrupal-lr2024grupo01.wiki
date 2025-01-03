@@ -22,7 +22,7 @@ Ahora hacemos tune a los controladores. Estos controladores son discretos, con t
 
 Nuestros controladores son PI, con las siguientes ganancias, para el motor izquierdo y el derecho respectivamente.
 
-<img src="https://github.com/user-attachments/assets/2e914d24-e093-4f52-bcc8-2cb163862c17" alt="Parametros control izq" width="400">
+<img src="https://github.com/user-attachments/assets/2e914d24-e093-4f52-bcc8-2cb163862c17" alt="Parametros control izq" width="800">
 
 # Simulación.
 Para una consigna de -0.2 m/s en cada rueda obtenemos la siguiente simulación de 5 segundos con error y salida respectivamente:
