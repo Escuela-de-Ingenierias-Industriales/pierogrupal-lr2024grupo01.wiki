@@ -14,7 +14,7 @@ El bloque Piero esta constituido del modelo obtenido en la identificación "Pier
 ## BCcontroler
 El bloque de BCcontroler es el siguiente:
 
-<img src="https://github.com/user-attachments/assets/8cb0c4c5-a477-426d-9c57-845a9f6a0b2" alt="bloque BCcontroler" width="600">
+<img src="https://github.com/user-attachments/assets/e6d0156b-53c7-468a-a0f6-d8c783b04c20" alt="bloque BCcontroler" width="600">
 
 Ahora hacemos tune a los controladores. Estos controladores son discretos, con tiempo de muestreo de 0,01 segundos y con salida limitada entre -255 y 255. Realizando el tune de los controladores probamos distintas opciones, entre ellas un controlador PID, pero su funcionamiento es peor que el de otros controladores PI posibles, seguimos buscando el controlador PI más rápido posible con un overshoot de 0%. Tras finalizar la sintonización conseguimos los siguientes parámetros en ambos controladores.
 
