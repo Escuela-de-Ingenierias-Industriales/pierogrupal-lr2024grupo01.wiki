@@ -25,7 +25,7 @@ A este subsistema le entra la salida de los sensores que entran por los pines A1
 
 El control de leds tiene como entrada las salidas de los sensores en centímetros y como salida 4 bits que representan las 4 opciones de obstáculos (no hay obstáculo, obstáculo derecha, obstáculo izquierda y obstáculo en ambos lados). La entrada se compara con un valor en centímetros (en este caso 20) y si se iguala o supera el valor no hay obstáculo en ese lado y si es menor sí hay obstáculo. El resto de la lógica está para proporcionar los cuatro bits de salida que representan las opciones de obstáculos.
 
-<img src="https://github.com/user-attachments/assets/bab35120-30bf-4985-9bca-05c613af5f5c" alt="Subsistema control de Leds" width="600">
+<img src="https://github.com/user-attachments/assets/cc5634ad-37b9-4088-884e-ce456f1679dc" alt="Subsistema control de Leds" width="600">
 
 ### Leds
 
