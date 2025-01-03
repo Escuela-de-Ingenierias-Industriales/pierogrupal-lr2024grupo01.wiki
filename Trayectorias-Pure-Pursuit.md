@@ -48,7 +48,7 @@ El bloque de función tendrá como entradas la pose del PIER2D2, los propios way
 
 El código del bloque de función es el siguiente: 
 
-![image](https://github.com/user-attachments/assets/512d2ed0-fa62-459f-809d-1b1ce2665dfa)
+![image](https://github.com/user-attachments/assets/138f6448-d5b1-4d6f-8ccc-fb5ed10ad4ee)
 
 donde con el uso de la variable i, el código hace un barrido haciendo que el PIER2D2 se acerque al waypoint más cercano, y se oriente correctamente hacia este.
 
