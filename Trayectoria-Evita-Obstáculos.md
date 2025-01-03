@@ -18,7 +18,7 @@ Como se puede ver este bloque tendrá como entradas la pose y las medidas de los
 
 El diagrama de estados de este bloque es el siguiente:
 
-![image](https://github.com/user-attachments/assets/3e35e94e-e871-47c5-a51f-f8f2f5db445a)
+![image](https://github.com/user-attachments/assets/e9c44604-33d7-4f02-afc9-b40bbb540604)
 
 Como se puede ver el bloque consta de 4 estados, en los que se distinguen la ausencia de obstáculos, la presencia de obstáculos por la derecha, por la izquierda y en ambos lados.
 
@@ -37,6 +37,6 @@ Este modelo no se podrá simular en la herramienta, ya que no se detectará pres
 
 En cuanto al resultado en el PIER2D2 se obtuvo el siguiente resultado:
 
-https://github.com/user-attachments/assets/a4a4eb1d-b4fa-44b5-b3f2-15423b952040
+https://github.com/user-attachments/assets/45b2af8b-2bc0-4de7-ac89-043083c990c7
 
 Donde se puede ver como consigue realizar correctamente la trayectoria evitando los obstáculos en este, en algunos momentos parece que esquiva obstáculos sin que estos existan, estos se debe a los propios sensores de infrarrojos usados, que cuentan con un error importante, además de la distancia de medición usada en los sensores que era muy alta para la trayectoria usada, al pasar esta muy cerca de una pared
