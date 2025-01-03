@@ -196,4 +196,4 @@ Parámetros del producto:
 
 ### Baterías 18650
 
-![image](https://github.com/user-attachments/assets/2badd12e-2e53-45c8-9974-a2f5d788238d)
+![image](https://github.com/user-attachments/assets/430a4054-e221-4c5d-8f23-1ab03e7b9303)
