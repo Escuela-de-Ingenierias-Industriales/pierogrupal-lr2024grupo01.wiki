@@ -18,7 +18,7 @@ Look-up table rueda izquierda:
 
 Look-up table rueda derecha:
 
-<img src="https://github.com/user-attachments/assets/463d26f8-1513-4b3e-8528-10fdf5b906f8" alt="Look-up table derecha" width="600">
+<img src="https://github.com/user-attachments/assets/1c5f6a4f-41b9-47ee-817a-6a43c9d6f141" alt="Look-up table derecha" width="600">
 
 ## Piero Hardware
 Este subsistema consta de otros 2 bloques:
