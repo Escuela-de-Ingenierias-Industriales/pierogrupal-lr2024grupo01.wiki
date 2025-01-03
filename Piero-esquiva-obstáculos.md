@@ -37,7 +37,7 @@ Este subsistema recibe los cuatro bits que indican donde se encuentran los obst�
 
 El control de motores también recibe los bits de los obstáculos y según donde haya obstáculo recibe un valor fijo de velocidad u otro. Si no hay obstáculos, ambas ruedas reciben 80 de PWM y sigue recto, si hay obstáculo a la derecha gira a la izquierda, si hay obstáculo a la izquierda gira a la derecha y si hay obstáculos a ambos lados se mueve hacia atrás girando hacia la derecha.
 
-<img src="https://github.com/user-attachments/assets/146b7047-d131-4e86-a9f9-37a17fddfe31" alt="Subsistema Control de motores" width="600">
+<img src="https://github.com/user-attachments/assets/26750b3c-2911-469a-9177-08d998315b96" alt="Subsistema Control de motores" width="600">
 
 ### Motores
 
