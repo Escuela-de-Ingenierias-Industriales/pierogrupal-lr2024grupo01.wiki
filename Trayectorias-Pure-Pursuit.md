@@ -15,8 +15,7 @@ Como se puede ver en la imagen tenemos el esquema de control de velocidad al que
 
 Bloque con los waypoints marcados en la trayectoria
 
-
-![image](https://github.com/user-attachments/assets/80f16489-46eb-4371-811b-39bc73154de6)
+![image](https://github.com/user-attachments/assets/4fac6122-2578-4b09-a09e-13403b110deb)
 
 Bloque PurePursuit de Simulink, en este bloque tenemos como entradas la pose del PIER2D2 y los waypoints del bloque anterior y como salidas nos da velocidad lineal, angular y orientación, en nuestro caso no se usará la salida de orientación porque el control que este bloque hace de orientación no es demasiado bueno
 Dentro de este mismo bloque hemos elegido la siguiente configuración:
