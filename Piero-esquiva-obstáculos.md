@@ -19,7 +19,7 @@ El modelo elaborado es el mostrado en la imagen:
 
 A este subsistema le entra la salida de los sensores que entran por los pines A1 y A2. Se encarga de transformar el valor en tensión a distancia en centímetros. Para ello en el datasheet del sensor hay una gráfica mostrada en el apartado [Sensor ultrasonidos](Estudio%20del%20Piero%20y%20de%20sus%20componentes#Sensor-ultrasonidos) que relaciona ambas variables y de la que se pueden sacar los suficientes puntos para adaptar la ganancia que se ve en la imagen.
 
-<img src="https://github.com/user-attachments/assets/89eacede-1f40-4f03-b67a-b836cb70c30a" alt="Subsistema sensores" width="600">
+<img src="https://github.com/user-attachments/assets/c50f7f33-1514-4243-82fc-cb16d1bc44a1" alt="Subsistema sensores" width="600">
 
 ### Control de Leds
 
