@@ -14,7 +14,7 @@ La velocidad se introduce en m/s y mediante las look-up tables se transforma en 
 
 Look-up table rueda izquierda:
 
-<img src="https://github.com/user-attachments/assets/5e82a3b7-42f0-4eab-a597-3a58efbe0ce1" alt="Look-up table izquierda" width="600">
+<img src="https://github.com/user-attachments/assets/bd978c1d-efe7-4560-bd37-a206c7a8e7f8" alt="Look-up table izquierda" width="600">
 
 Look-up table rueda derecha:
 
