@@ -40,7 +40,7 @@ Como se puede ver las salidas de este bloque vendrían dadas por el estado en el
 
 El resultado conseguido en simulación es el siguiente:
 
-<img src="https://github.com/user-attachments/assets/5aa597a8-7ecc-49b9-82db-c0449e9ceec0" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/0a2568bc-935b-4dbb-a6dd-b9cf5265b51d" alt="1" width="600">
 
 Como se puede observar la simulación consigue hacer de forma satisfactoria la trayectoria
 
