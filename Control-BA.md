@@ -2,7 +2,7 @@ El objetivo del control de bucle abierto es conseguir que el pier2d2 siga una tr
 
 # Modelo
 
-<img src="https://github.com/user-attachments/assets/f91e7537-8ecf-4ae5-910f-5729b0785f35" alt="Modelo Control BA" width="600">
+<img src="https://github.com/user-attachments/assets/dbe91eab-f674-4ea7-8fda-a8ae220dc2a1" alt="Modelo Control BA" width="600">
 
 # Subsistemas
 ## Control BA
