@@ -12,7 +12,7 @@ Como se puede ver el esquema es muy similar al usado en el PurePursuit, salvo qu
  
 ## Bloque Diagrama de Estados
 
-![image](https://github.com/user-attachments/assets/36bafb7a-98cb-4cb0-b71a-d308fd396e12)
+![image](https://github.com/user-attachments/assets/904e0574-a152-4207-b587-07a138c8dab0)
 
 Como se puede ver este bloque tendrá como entradas la pose y las medidas de los sensores AÑADIR ENLACE SENSORES y tendrá como salidas las velocidades lineal y angular, además de la señal de control previamente comentada.
 
