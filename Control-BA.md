@@ -8,7 +8,7 @@ El objetivo del control de bucle abierto es conseguir que el pier2d2 siga una tr
 ## Control BA
 El subsistema consiste en el siguiente esquemático:
 
-<img src="https://github.com/user-attachments/assets/4d9b50e4-2440-4af0-af7d-5030b555e2d0" alt="Subsistema Control BA" width="600">
+<img src="https://github.com/user-attachments/assets/3a3e91bc-1b15-426b-be7d-1d569b8d51cd" alt="Subsistema Control BA" width="600">
 
 La velocidad se introduce en m/s y mediante las look-up tables se transforma en una señal PWM que se manda a los motores ya que así es como funcionan. Los valores de las tablas se obtienen del bloque de [Rampa motores](Control-BA#rampa-motores).
 
