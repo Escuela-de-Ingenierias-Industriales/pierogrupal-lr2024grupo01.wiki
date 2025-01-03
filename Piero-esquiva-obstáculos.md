@@ -43,7 +43,7 @@ El control de motores también recibe los bits de los obstáculos y según donde
 
 Los motores reciben las velocidades en PWM del bloque control de motores y se las mandan a las respectivas ruedas. La rueda derecha está conectada a los pines 8, 9, 10 y la izquierda a los pines 11, 12 y 13.
 
-<img src="https://github.com/user-attachments/assets/c8aee4e4-964f-465e-815c-0e6437abd732" alt="Subsistema Motores" width="600">
+<img src="https://github.com/user-attachments/assets/d0ab4b6e-4ceb-4452-918f-e9aa8dadc144" alt="Subsistema Motores" width="600">
 
 # Vídeo de funcionamiento
 
