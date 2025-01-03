@@ -153,7 +153,7 @@ Pin (+): No se conecta (en caso de conectarlo no tiene efecto).
 
 Voltímetro autoalimentado modelo (DSN-DVM-368) para indicación sencilla de la tensión continua. Admite tensiones de entre 4,5V y 30V. Se alimenta desde la misma tensión que mide (conexión a 2hilos), por lo que no necesita una conexión específica para ello.
 
-![image](https://github.com/user-attachments/assets/8289eaa4-49e7-40dc-975c-2374caad439f)
+![image](https://github.com/user-attachments/assets/2814ba83-765d-4bc0-bd11-b6bfcc104a2f)
 
 Características:
 - Display indicador en color rojo.
