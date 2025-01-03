@@ -22,7 +22,7 @@ Para el controlador se ha usado un tipo P, procurando conseguir una respuesta su
 Obteniendo la siguiente respuesta ideal:
 
 
-<img src="https://github.com/user-attachments/assets/b839ccd6-1648-4ac6-8a78-cd315b829089" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/5f452498-66ac-4f2c-832b-5894c0a7e3ef" alt="1" width="600">
 <img src="https://github.com/user-attachments/assets/abbc89ea-53f5-4fc4-923a-5c7e9c3bdaa4" alt="0.7" width="400">
 
 Como se puede observar con un controlador tipo P parece suficiente para tener un controlador eficiente, no sería efectivo el uso de un PID, ya que, este se usa principalmente cuando se tienen señales con mucha variación.
