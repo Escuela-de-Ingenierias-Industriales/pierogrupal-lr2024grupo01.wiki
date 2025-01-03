@@ -7,7 +7,7 @@
 ## Introducción
 Un departamento de robótica ha construido una plataforma móvil denominada PIERO, con tracción diferencial mediante dos motores eléctricos (provistos de sensores de posición del eje), y alimentados a través de un amplificador de potencia gobernado por una tarjeta tipo Arduino Mega 2540. Nos pide que como ingenieros estudiemos la plataforma y desarrollemos todo lo necesario para que pueda ser controlada con consignas de velocidad lineal y angular. Habría pues que realizar una caracterización mecánica y eléctrica del vehículo y desarrollar el software necesario para que se ejecute en el Arduino. Como ayuda el departamento nos ha suministrado la herramienta software Matlab y nos asegura su idoneidad para la creación de este software de control. 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/08a63749-983f-4595-aede-a117a6fc38f7">
+<img src="https://github.com/user-attachments/assets/94d82859-ad04-44da-b06a-3a8c30393fad">
 </div>
 
 ---
