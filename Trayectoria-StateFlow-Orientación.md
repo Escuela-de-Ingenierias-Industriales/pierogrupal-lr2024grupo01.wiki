@@ -4,6 +4,11 @@
 
 Para esta segunda trayectoria se tratará de añadir un control a la velocidad angular mediante la orientación, consiguiendo así una velocidad angular más precisa y adecuada. Para ello, se reutilizará el modelo empleado en la primera trayectoria.
 
+## Stateflow base
+Partimos de este diagrama de estados para sustituir el escenario en el que introducíamos velocidad lineal y angular
+
+![image](https://github.com/user-attachments/assets/9a3ad969-323e-462a-889a-37517a88e42b)
+
 ## Esquema
 
 El esquema final que se ha usado es el siguiente:
