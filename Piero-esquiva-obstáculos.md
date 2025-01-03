@@ -12,7 +12,7 @@ Para hacer una toma de contacto con el Piero antes de comenzar con un control m√
 
 El modelo elaborado es el mostrado en la imagen:
 
-<img src="https://github.com/user-attachments/assets/f5915938-57e4-40d1-ac48-a8fed5a13699" alt="Modelo esquiva obstaculos" width="600">
+<img src="https://github.com/user-attachments/assets/eab277e6-0c3d-4549-9590-84cf13650ab5" alt="Modelo esquiva obstaculos" width="600">
 
 ## Subsistemas
 ### Sensores
