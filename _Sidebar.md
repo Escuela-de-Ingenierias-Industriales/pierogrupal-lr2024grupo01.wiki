@@ -9,3 +9,4 @@
 - [Control BC](Control-BC)
 - [Primera Trayectoria](Primera-Trayectoria)
 - [StateFlow Orientación](Trayectoria-StateFlow-Orientación)
+- [Trayectorias PurePursuit](Trayectorias-Pure-Pursuit)
