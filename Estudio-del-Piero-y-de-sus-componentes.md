@@ -192,7 +192,7 @@ Parámetros del producto:
 
 ### Portabaterías
 
-![image](https://github.com/user-attachments/assets/e0aa340d-4f4a-47c3-9fd1-5949b520899e)
+![image](https://github.com/user-attachments/assets/0772ab80-220f-4c4d-b97e-fa7bc9be4dee)
 
 ### Baterías 18650
 
