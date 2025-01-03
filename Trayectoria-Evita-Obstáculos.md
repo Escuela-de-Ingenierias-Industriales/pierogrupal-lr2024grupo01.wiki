@@ -33,7 +33,7 @@ Cuando se detecten obstáculos por ambos lados el PIER2D2 cambiará su direcció
 
 # Resultado
 
-Este modelo no se podrá simular en la herramienta, ya que no se detectará presencia de obstáculos y tendrá como resultado el mismo que en el [Modelo PurePursuit Simulink](Trayectorias-Pure-Pursuit#resultados).
+Este modelo no se podrá simular en la herramienta, ya que no se detectará presencia de obstáculos y tendrá como resultado el mismo que en el (Modelo PurePursuit Simulink)[Trayectorias-Pure-Pursuit#resultados].
 
 En cuanto al resultado en el PIER2D2 se obtuvo el siguiente resultado:
 
