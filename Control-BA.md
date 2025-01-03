@@ -34,7 +34,7 @@ Este bloque recibe valores de los encoders de los motores y los transforma a m/s
 # Otros modelos
 ## Rampa motores
 
-<img src="https://github.com/user-attachments/assets/39ea984b-b93f-4cf5-a04b-fc4d9fb9d273" alt="Modelo rampa motores" width="600">
+<img src="https://github.com/user-attachments/assets/73dd6102-b4f3-4293-be21-1852114b1d8c" alt="Modelo rampa motores" width="800">
 
 Este modelo recibe un escenario como el de la siguiente imagen:
 
