@@ -48,3 +48,4 @@ Los motores reciben las velocidades en PWM del bloque control de motores y se la
 # Vídeo de funcionamiento
 
 Uploading Video de WhatsApp 2024-10-15 a las 19.35.13_8aca8603.mp4…
+
