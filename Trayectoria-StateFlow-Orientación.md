@@ -8,8 +8,7 @@ Para esta segunda trayectoria se tratará de añadir un control a la velocidad a
 
 El esquema final que se ha usado es el siguiente:
 
-![image](https://github.com/user-attachments/assets/cc75ae80-0f9a-4045-a531-3056d34ee397)
-
+![image](https://github.com/user-attachments/assets/81367ddb-65c5-4ad9-9c75-bcd083022823)
 Como se puede ver en este esquema se ha añadida un controlador que será el que nos consiga la velocidad angular del sistema, para ello usará una orientación deseada que le brindará el bloque de StateFlow.
 
 
