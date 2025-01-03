@@ -32,15 +32,13 @@ El resultado obtenido en simulación es el siguiente:
 
 Como se puede ver realiza correctamente la trayectoria hasta el punto final, donde es incapaz de seguir la trayectoria correctamente.
 
-El resultado obtenido en el PIER2D2 es similar al obtenido en la trayectoria final evita obstáculos, ya que para este modelo se uso como base este bloque. [trayectoria final evita obstáculos](Trayectoria-Evita-Obstáculos#Resultado)
-
-AÑADIR LINK VIDEO
+El resultado obtenido en el PIER2D2 es similar al obtenido en la [trayectoria final evita obstáculos](Trayectoria-Evita-Obstáculos#Resultado), ya que para este modelo se uso como base este bloque. 
 
 # **Modelo Pure Pursuit Matlab**
 
 ## Esquema
 
-![image](https://github.com/user-attachments/assets/1890b9db-97a0-4c5b-98ee-55a1cb0d8cd8)
+![image](https://github.com/user-attachments/assets/67c69228-92f0-41b6-af7c-cc2b6b592fb7)
 
 En este caso como se puede ver en la imagen se realizará control por orientación usando el controlador y modelo del control por orientación previamente hecho AÑADIR ENLACE. Además a este modelo se le añadirán un bloque con los waypoints de la trayectoria, un bloque de función de Matlab que hará la función de Pure Pursuit y una memoria para este.
 
