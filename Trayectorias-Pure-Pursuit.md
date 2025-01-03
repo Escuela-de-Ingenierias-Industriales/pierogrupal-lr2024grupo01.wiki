@@ -62,7 +62,9 @@ Como se puede observar este consigue seguir de manera correcta la trayectoria.
 
 El el PIER2D2 se obtuvo el siguiente resultado:
 
-https://github.com/user-attachments/assets/5a25a069-96bb-4413-aff4-b3a3587a2e12
+
+https://github.com/user-attachments/assets/50ff17f5-351a-4f98-b081-771bc696578e
+
 
 # Conclusión
 
