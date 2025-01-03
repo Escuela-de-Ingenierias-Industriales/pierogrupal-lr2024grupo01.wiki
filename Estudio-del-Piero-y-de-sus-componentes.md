@@ -1,0 +1,199 @@
+Estudio de un robot móvil: PIERO, características mecánicas y eléctricas, sensores, electrónica de potencia y computacional. ¿Matlab? habrá que ver lo que es si nos han dicho que lo usemos y la forma de aplicarlo. Para este tema se propone la realización la siguiente actividad tipo puzle:
+# Piezas del puzle
+1. Estudio de las partes del robot PIERO: dispositivos y cableado.
+2. Estudio de la programación IDE del Arduino Mega (interrupciones. lectura de encoders).
+3. Estudio del Arduino Mega 2560 para su programación con Simulink: librería y entorno específico.
+---
+## Estudio de la programación IDE del Arduino Mega
+Me he dedicado al estudio del Arduino Mega 2560 para su programación con Simulink: librería y entorno específico.
+He elaborado un documento word con la morfología del arduino y sus características físicas, luego he buscado librerías útiles para añadir a la hora de programar en Arduino IDE y por último, en el apartado de simulink he puesto enlaces relacionados a vídeos explicatorios de simulink y simulink para robótica y arduino; además he puesto el add-on de matlab que hay que añadir para trabajar con arduino en simulink.
+Sobre estas cosas he hecho mis preguntas, que son:
+1. Qué paquete añadir en MATLAB para trabajar en simulink para Arduino?
+ Simulink Support Package for Arduino Hardware
+
+2. Como configurar y correr el modelo simulink en Arduino
+Pasos en Word
+
+3. Algunas librerías para incluir en Arduino ide.
+Word
+
+4. Pines de la placa Arduino
+Word
+
+5. Características del Arduino 
+Word
+
+6. Para que sirven los pines icsp?
+Word
+
+7. ¿Como hacer los diagramas de estados en simulink?
+
+8. ¿Como crear modelo en simulink?
+
+Word con la información:
+[Arduino 2560 y simulink.docx](https://github.com/user-attachments/files/17075793/Arduino.2560.y.simulink.docx)
+
+---
+## Estudio de las partes del robot PIERO: dispositivos y cableado.
+Dado que hemos montado un Piero en grupo, esta parte ha sido esencial para la realización del proyecto. A continuación, se detallan los componentes del Piero con sus datasheets correspondientes.
+
+### Motor y encoder
+
+![image](https://github.com/user-attachments/assets/0bade119-6823-4e05-8b9b-e99db0a71143)
+
+Características:
+- Tipo: motor reductor de CC
+- Modelo: JGA25-371
+- Potencia: 3-4W
+- Voltaje: 12V
+- Actual: 0.25a/0.45a/0.33a
+- Velocidad: 18-1930RPM
+- Par máximo: 9 kg cm
+- Diámetro exterior: 25 mm (diferentes parámetros, diferentes longitudes)
+- Rodamiento: 12 mm D, 8 mm de largo
+- Velocidad ajustable: Sí
+
+Cableado:
+- Cable rojo - alimentación positiva del motor (+) (cambia positivo y negativo del motor, cambia la rotación)
+- Cable blanco - alimentación negativa del motor (-) (cambiando positivo y negativo del motor, que cambia la rotación))
+- Cable amarillo – retroalimentación de señal (una rotación del motor tiene 11 señales)
+- Cable verde – retroalimentación de señal (una rotación del motor tiene 11 señales)
+- Cable azul: fuente de alimentación del codificador positivo (+) (3,3-5 V), no puede estar equivocado
+- Cable negro - negativo de la fuente de alimentación del codificador (-) (3,3-5 V), no puede estar equivocado
+
+
+![image](https://github.com/user-attachments/assets/fea4352b-b8fa-4f33-a1c7-63b49241fdc3)
+
+### Sensor ultrasonidos
+
+[Datasheet](https://github.com/user-attachments/files/17090484/GP2Y0A21YK0F.3.PDF)
+
+![image](https://github.com/user-attachments/assets/78fd7a6c-e391-4b4d-b90c-9120e2bf0e58)
+![image](https://github.com/user-attachments/assets/2b2d367e-b439-4637-81ec-9d11b6100763)
+
+### Driver de potencia L298
+
+Para adaptar la tensión a una que le sirva a la placa de arduino y que además no queme los demás componentes del Piero es necesario incorporar este driver de potencia.
+
+[Datasheet](https://github.com/user-attachments/files/17090492/L298N-Motor-Driver-Datasheet.1.pdf)
+
+![image](https://github.com/user-attachments/assets/71702b05-3389-4506-8460-dbd443fbd1e3)
+![image](https://github.com/user-attachments/assets/4cb752e8-c62c-4c8b-b3fb-e3140763425a)
+
+### Arduino MEGA 2560
+
+Pines de la placa de arduino:
+![image](https://github.com/user-attachments/assets/624d45b7-01af-41be-a969-afa861067bd7)
+![image](https://github.com/user-attachments/assets/108f2527-ea67-4b91-a194-7f84fff2e115)
+![image](https://github.com/user-attachments/assets/c29cbaac-221b-43c5-8f94-435e5430be4e)
+Características de Arduino MEGA 2560:
+- Microcontrolador: ATmega2560
+- Tensión de alimentación: 5V
+- Tensión de entrada recomendada: 7-12V
+- Límite de entrada: 6-20V
+- Pines digitales: 54 (14 con PWM)
+- Entradas analógicas: 16
+- Corriente máxima por pin: 40 mA
+- Corriente máxima para el pin 3.3V: 50 mA
+- Memoria flash: 256 KB
+- SRAM: 8 KB
+- EEPROM: 4 KB
+- Velocidad de reloj: 16 MHz
+- [Datasheet](https://github.com/user-attachments/files/17090495/atmega2560.2.pdf)
+
+
+### Interruptor
+
+![image](https://github.com/user-attachments/assets/1d585a21-e2b6-480c-ad65-c4b7192c43fb)
+
+Interruptor de palanca subminiatura Goobay, 2 pines, ON-OFF, carcasa azul
+Este interruptor de palanca subminiatura Goobay compacto con 2 pines permite un fácil cambio de ON-OFF y es ideal para proyectos de bricolaje y fabricación de modelos. Con una capacidad de carga máxima de 3A/125V y una robusta palanca metálica, ofrece un rendimiento confiable en un formato pequeño.
+
+Características:
+- Dimensiones compactas con un ancho de 5 mm, una altura de 7 mm y una longitud de 8 mm.
+- Fácil de usar con funcionalidad ON-OFF, adecuado para una amplia gama de aplicaciones.
+- Palanca de metal para una confiabilidad duradera y un control preciso.
+- Tipo de interruptor: interruptor de palanca subminiatura
+- Número de pines: 2
+- Carga máxima: 3A / 125V
+- Posiciones del interruptor: ON-OFF
+- Montaje: con ojales para soldar
+- Color: Azul
+- La palanca del interruptor está hecha de metal.
+- [Datasheet](https://github.com/user-attachments/files/18267681/Subminiatur.Kippschalter.2.Pin.EIN-AUS-10013.pdf)
+
+### Voltaje sensor
+
+![image](https://github.com/user-attachments/assets/8170eb0d-2cb1-40ed-b966-bae49e9bc28e)
+
+Descripción:
+Este módulo se basa en un diseño de principio de divisor resistivo,
+Hace que el voltaje de entrada del terminal de interfaz se reduzca 5 veces,
+Voltaje de entrada analógico Arduino hasta 5 V, entonces el voltaje de entrada del módulo de detección de voltaje no puede ser superior a 5 V × 5 = 25 V.
+(Si se utiliza el sistema de 3,3 V, el voltaje de entrada no puede exceder los 3,3 Vx5 = 16,5 V).
+Debido a que los chips Arduino AVR se utilizan en 10 AD, la resolución del módulo analógico es de 0,00489 V (5 V/1023).
+Por lo tanto, el módulo de detección de voltaje detecta un voltaje de entrada mínimo de 0,00489 V × 5 = 0,02445 V.
+
+Características:
+- Rango de entrada de voltaje: CC 0-25 V.
+- Rango de detección de voltaje: DC0.02445V-25V.
+- Resolución analógica de voltaje: 0,00489 V.
+- Conector de entrada CC: cátodo terminal conectado a VCC, polo negativo GND.
+- Interfaz de salida:
+- + 5 V o 3,3 V.
+- GND
+- Clavijas S Arduino AD.
+
+Conexionado:
+Pin (-): a masa (GND) del Arduino
+Pin (S): a una entrada analógica del Arduino
+Pin (+): No se conecta (en caso de conectarlo no tiene efecto).
+
+### Display
+
+Voltímetro autoalimentado modelo (DSN-DVM-368) para indicación sencilla de la tensión continua. Admite tensiones de entre 4,5V y 30V. Se alimenta desde la misma tensión que mide (conexión a 2hilos), por lo que no necesita una conexión específica para ello.
+
+![image](https://github.com/user-attachments/assets/8289eaa4-49e7-40dc-975c-2374caad439f)
+
+Características:
+- Display indicador en color rojo.
+- Punto decimal con ajuste automático.
+- Dimensiones tremendamente compactas, tan sólo 22x13x8 mm.
+- La velocidad de medición es de 200ms aproximadamente.
+- Resolución: 1% (+/- 1 dígito).
+- Longitud del cable: 150mm aproximadamente.
+
+### LED RGB
+
+![image](https://github.com/user-attachments/assets/ead9924b-67dc-4ab3-a839-c1a94584919e)
+
+Está hecho de un enchufe a todo color, por R, G, B El voltaje de entrada PWM de tres pines se puede ajustar en tres colores primarios (rojo/azul/verde) para lograr un efecto de mezcla de color completo. Se puede lograr un módulo de control con efectos de iluminación geniales para Arduino.
+
+Características del producto:
+- Uso de LED enchufables a todo color
+- Resistencia RGB tricolor limitadora de corriente para evitar quemaduras.
+- Se obtiene ajustando PWM tres colores primarios para mezclar diferentes colores.
+
+Parámetros del producto:
+- Tamaño: 20x10x7mm (Lx Wx H)
+- de PCB Color: negro
+- Utiliza LED ultrabrillante a todo color de 5mm
+- Con resistencia limitadora de corriente para evitar que se queme el LED
+- Se puede conectar a una variedad de microordenadores de un solo chip
+- Ilumina el LED a alto nivel
+- Voltaje de funcionamiento: 3,3 V/5V
+- Peso: 2,2G
+- Se puede conectar directamente a la placa base Arduino sin conexión de cable DuPont.
+- Basado en el programa de prueba simple Arduino
+
+### Cables Dupont variados
+
+![image](https://github.com/user-attachments/assets/b8f39857-206b-416f-84aa-43b415068709)
+
+### Portabaterías
+
+![image](https://github.com/user-attachments/assets/e0aa340d-4f4a-47c3-9fd1-5949b520899e)
+
+### Baterías 18650
+
+![image](https://github.com/user-attachments/assets/2badd12e-2e53-45c8-9974-a2f5d788238d)
