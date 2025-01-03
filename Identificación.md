@@ -46,4 +46,4 @@ Una vez tenemos los datos importados correctamente, estimamos funciones de trans
 
 Para elegir el modelo tenemos que llegar a un compromiso entre complejidad y lo buena que es la estimación. En este caso se seleccionarán las funciones con dos polos y ningún cero. Con estas funciones de transferencia crearemos el modelo de los motores en Simulink que emplearemos para simular y sintonizar los controladores. Finalmente generamos el siguiente subsistema, "PieroModel".
 
-<img src="https://github.com/user-attachments/assets/8e41f834-e673-44c3-b228-36bedc0f592" alt="der21" width="800">
+<img src="https://github.com/user-attachments/assets/7c607072-7c48-4738-a514-058f64c6f91c" alt="der21" width="800">
