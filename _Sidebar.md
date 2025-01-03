@@ -10,3 +10,4 @@
 - [Primera Trayectoria](Primera-Trayectoria)
 - [StateFlow Orientación](Trayectoria-StateFlow-Orientación)
 - [Trayectorias PurePursuit](Trayectorias-Pure-Pursuit)
+- [Trayectoria Evita Obstáculos](Trayectoria-Evita-Obstáculos)
