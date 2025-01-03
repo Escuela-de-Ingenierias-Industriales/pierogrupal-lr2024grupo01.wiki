@@ -42,7 +42,7 @@ El resultado obtenido en el PIER2D2 es similar al obtenido en la [trayectoria fi
 
 En este caso como se puede ver en la imagen se realizará control por orientación usando el controlador y [modelo de control por orientación](Trayectoria-StateFlow-Orientación#Esquema) previamente hecho. Además a este modelo se le añadirán un bloque con los waypoints de la trayectoria, un bloque de función de Matlab que hará la función de Pure Pursuit y una memoria para este.
 
-![image](https://github.com/user-attachments/assets/a8205d48-74d5-46a1-b056-ff58b45cc6d8)![image](https://github.com/user-attachments/assets/fc76375e-ad82-4390-85e8-224f21c663ca)
+![image](https://github.com/user-attachments/assets/e8919cf7-3521-431b-8d99-aec2a1d669c1)
 
 El bloque de función tendrá como entradas la pose del PIER2D2, los propios waypoints y la entrada de memoria necesaria para llevar el conteo de la variable auxiliar usada en este. Como salidas tendrá la velocidad lineal, la orientación necesaria y la variable auxiliar usada para que la guarde la memoria.
 
