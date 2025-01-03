@@ -56,7 +56,7 @@ donde con el uso de la variable i, el código hace un barrido haciendo que el PI
 
 En la simulación se obtuvo el siguiente resultado:
 
-<img src="https://github.com/user-attachments/assets/7f980add-2fc5-4254-bde5-9972b0190d1e" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/d6a42d39-eb28-4d34-bfb0-4070d0b05859" alt="1" width="600">
 
 Como se puede observar este consigue seguir de manera correcta la trayectoria.
 
