@@ -1,6 +1,6 @@
 # Piero 2024/25
 **Fecha:** 28/12/2024
-**Alumno:** Félix Sebastian Romero Koch
+**Grupo 1:** Félix Sebastian Romero Koch
 
 ---
 
