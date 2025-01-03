@@ -5,4 +5,6 @@
 - [Creación PieR2D2](Creación-PieR2D2)
 - [Piero esquiva obstáculos](Piero-esquiva-obstáculos)
 - [Control BA](Control-BA)
+- [Identificación](Identificación)
 - [Control BC](Control-BC)
+- [Primera Trayectoria](Primera-Trayectoria)
