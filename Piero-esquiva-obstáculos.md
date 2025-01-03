@@ -31,7 +31,7 @@ El control de leds tiene como entrada las salidas de los sensores en centímetro
 
 Este subsistema recibe los cuatro bits que indican donde se encuentran los obstáculos y dependiendo de la situación enciende el Led de un color u otro. Se enciende de verde si no hay obstáculos, de azul si hay obstáculo a la izquierda, de rojo si hay obstáculo a la derecha y rojo parpadeante si hay obstáculos a ambos lados.
 
-<img src="https://github.com/user-attachments/assets/aecaf310-a58b-4775-aea7-32570456cd2c" alt="Subsistema Leds" width="600">
+<img src="https://github.com/user-attachments/assets/bfa87c2c-c5eb-4b12-b349-2eed6a1e2e41" alt="Subsistema Leds" width="600">
 
 ### Control de motores
 
