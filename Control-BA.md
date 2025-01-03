@@ -29,7 +29,7 @@ Este bloque es el mismo que el explicado en el piero evita obstáculos ([Motores
 ### Medidor velocidad
 Este bloque recibe valores de los encoders de los motores y los transforma a m/s para mandarselos al bloque [Rampa motores](Control-BA#rampa-motores). Para ello ha hecho falta medir el diámetro de las ruedas y medir cuanto miden los encoders cuando una rueda da una vuelta.
 
-<img src="https://github.com/user-attachments/assets/0c4500d6-6b1f-4949-848a-05f21989e63e" alt="Look-up table derecha" width="600">
+<img src="https://github.com/user-attachments/assets/0de718bf-ef3d-4fca-886e-0d8ff996ee49" alt="Look-up table derecha" width="600">
 
 # Otros modelos
 ## Rampa motores
