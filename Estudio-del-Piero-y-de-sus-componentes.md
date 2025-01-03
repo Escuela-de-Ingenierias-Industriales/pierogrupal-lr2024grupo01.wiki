@@ -104,7 +104,7 @@ Características de Arduino MEGA 2560:
 
 ### Interruptor
 
-![image](https://github.com/user-attachments/assets/1d585a21-e2b6-480c-ad65-c4b7192c43fb)
+![image](https://github.com/user-attachments/assets/067e0a7b-9d16-4fdf-8653-8f2584be3a47)
 
 Interruptor de palanca subminiatura Goobay, 2 pines, ON-OFF, carcasa azul
 Este interruptor de palanca subminiatura Goobay compacto con 2 pines permite un fácil cambio de ON-OFF y es ideal para proyectos de bricolaje y fabricación de modelos. Con una capacidad de carga máxima de 3A/125V y una robusta palanca metálica, ofrece un rendimiento confiable en un formato pequeño.
