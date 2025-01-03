@@ -34,4 +34,6 @@ Para una consigna de -0.2 m/s en cada rueda obtenemos la siguiente simulación d
 Comprobamos que funciona el control como se esperaba, en este video visualizamos el error de la velocidad. Sigue la consigna de -0.2m/s en cada motor, el control actúa rápidamente para que el error tienda a 0. Cuando se perturba la rueda frenándola aumenta el error y cuando se libera el error vuelve rápidamente a 0.
 Estamos bastante satisfechos con el control y la respuesta obtenida en ambos motores.
 
-https://github.com/user-attachments/assets/df88f9e5-0472-4bf8-9b8b-71b8e51ae531
+
+https://github.com/user-attachments/assets/182e8c88-cea7-4b63-8799-e7a8add9a7d9
+
