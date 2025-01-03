@@ -32,7 +32,7 @@ El resultado obtenido en simulación es el siguiente:
 
 Como se puede ver realiza correctamente la trayectoria hasta el punto final, donde es incapaz de seguir la trayectoria correctamente.
 
-El resultado obtenido en el PIER2D2 es similar al obtenido en la trayectoria final evita obstáculos, ya que para este modelo se uso como base este bloque. [trayectoria final evita obstáculos](Trayectoria-Evita-Obstáculos)
+El resultado obtenido en el PIER2D2 es similar al obtenido en la trayectoria final evita obstáculos, ya que para este modelo se uso como base este bloque. [trayectoria final evita obstáculos](Trayectoria-Evita-Obstáculos#Resultado)
 
 AÑADIR LINK VIDEO
 
