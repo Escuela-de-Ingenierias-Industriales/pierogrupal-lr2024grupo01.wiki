@@ -188,7 +188,7 @@ Parámetros del producto:
 
 ### Cables Dupont variados
 
-![image](https://github.com/user-attachments/assets/b8f39857-206b-416f-84aa-43b415068709)
+![image](https://github.com/user-attachments/assets/836a7595-7d09-45ca-aa89-6b7d48b47822)
 
 ### Portabaterías
 
