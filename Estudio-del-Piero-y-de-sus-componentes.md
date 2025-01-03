@@ -39,7 +39,7 @@ Dado que hemos montado un Piero en grupo, esta parte ha sido esencial para la re
 
 ### Motor y encoder
 
-![image](https://github.com/user-attachments/assets/0bade119-6823-4e05-8b9b-e99db0a71143)
+![image](https://github.com/user-attachments/assets/49f3f632-a587-403f-9f5a-f7056f3fdaf0)
 
 Características:
 - Tipo: motor reductor de CC
