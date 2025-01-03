@@ -124,7 +124,7 @@ Características:
 
 ### Voltaje sensor
 
-![image](https://github.com/user-attachments/assets/8170eb0d-2cb1-40ed-b966-bae49e9bc28e)
+![image](https://github.com/user-attachments/assets/67ecb935-d02a-4e1c-911f-96960a4b468c)
 
 Descripción:
 Este módulo se basa en un diseño de principio de divisor resistivo,
