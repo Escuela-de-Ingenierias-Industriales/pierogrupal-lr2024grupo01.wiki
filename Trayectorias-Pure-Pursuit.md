@@ -28,11 +28,11 @@ Donde se usan como parámetros la velocidad lineal deseada, una velocidad angula
 
 El resultado obtenido en simulación es el siguiente:
 
-<img src="https://github.com/user-attachments/assets/b080ac67-390c-4251-9c87-255b616dbad5" alt="1" width="600">
+<img src="https://github.com/user-attachments/assets/8e72dadd-d59a-49f4-8c73-96a436ff0113" alt="1" width="600">
 
 Como se puede ver realiza correctamente la trayectoria hasta el punto final, donde es incapaz de seguir la trayectoria correctamente.
 
-El resultado obtenido en el PIER2D2 es similar al obtenido en la trayectoria final evita obstáculos, ya que para este modelo se uso como base este bloque.
+El resultado obtenido en el PIER2D2 es similar al obtenido en la trayectoria final evita obstáculos, ya que para este modelo se uso como base este bloque. [trayectoria final evita obstáculos](Trayectoria-Evita_Obstáculos)
 
 AÑADIR LINK VIDEO
 
