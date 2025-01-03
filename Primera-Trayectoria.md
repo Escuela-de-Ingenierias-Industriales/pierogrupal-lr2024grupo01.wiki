@@ -38,12 +38,13 @@ Ahora en vez de tener una única consigna, sustituimos la consigna constante por
 <img src="https://github.com/user-attachments/assets/7f282fe8-f28f-4cee-adfb-ef180e9b38ba" alt="1" width="600">
 
 Este es el escenario con el que trabajamos:
-<img src="https://github.com/user-attachments/assets/9da870b5-2601-401a-bf7f-caee9fef36de" alt="1" width="600">
+
+<img src="https://github.com/user-attachments/assets/d2e01bb9-d8e5-440e-8de6-33632cf04ecc" alt="1" width="600">
 
 ## Prueba de la primera trayectoria.
 
 La primera trayectoria programada consistía en avanzar en línea recta cuatro baldosas, girar a la izquierda, avanzar dos baldosas, girar a la derecha y avanzar dos baldosas.
 
-https://github.com/user-attachments/assets/6895f223-01fa-4a8b-a52d-181753fe93e8
+https://github.com/user-attachments/assets/2a3aff37-502a-4380-9d05-79df22f6d5aa
 
 El comportamiento del robot en la primera trayectoria es muy bueno, estamos muy satisfechos con el control, pues es bastante preciso.
