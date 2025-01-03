@@ -11,7 +11,7 @@ Para ello se hará uso de los controles de velocidad lineal y angular hechos pre
 
 Como se puede ver en la imagen tenemos el esquema de control de velocidad al que se le añaden dos bloques que son los siguientes:
 
-![image](https://github.com/user-attachments/assets/b41214b5-cb6f-47bf-80e9-5590e1fb4deb)
+![image](https://github.com/user-attachments/assets/dab2c839-2f98-43ee-b9af-b4638b22fc45)
 
 Bloque con los waypoints marcados en la trayectoria
 
