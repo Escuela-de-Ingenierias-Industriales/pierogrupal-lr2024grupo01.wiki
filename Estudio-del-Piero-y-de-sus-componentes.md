@@ -165,7 +165,7 @@ Características:
 
 ### LED RGB
 
-![image](https://github.com/user-attachments/assets/ead9924b-67dc-4ab3-a839-c1a94584919e)
+![image](https://github.com/user-attachments/assets/e4844373-7cd3-4f00-9c14-da88fd245394)
 
 Está hecho de un enchufe a todo color, por R, G, B El voltaje de entrada PWM de tres pines se puede ajustar en tres colores primarios (rojo/azul/verde) para lograr un efecto de mezcla de color completo. Se puede lograr un módulo de control con efectos de iluminación geniales para Arduino.
 
