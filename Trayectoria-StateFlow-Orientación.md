@@ -1,15 +1,13 @@
-# Segunda Trayectoria
+# Introducción
 
-## Introducción
+Para esta segunda trayectoria se tratará de añadir un control a la velocidad angular mediante la orientación, consiguiendo así una velocidad angular más precisa y adecuada. Para ello, se reutilizará el modelo empleado en la trayectoria anterior.
 
-Para esta segunda trayectoria se tratará de añadir un control a la velocidad angular mediante la orientación, consiguiendo así una velocidad angular más precisa y adecuada. Para ello, se reutilizará el modelo empleado en la primera trayectoria.
-
-## Stateflow base
+# Stateflow base
 Partimos de este diagrama de estados para sustituir el escenario en el que introducíamos velocidad lineal y angular
 
 ![image](https://github.com/user-attachments/assets/9a3ad969-323e-462a-889a-37517a88e42b)
 
-## Esquema
+# Esquema
 
 El esquema final que se ha usado es el siguiente:
 
@@ -17,7 +15,7 @@ El esquema final que se ha usado es el siguiente:
 Como se puede ver en este esquema se ha añadida un controlador que será el que nos consiga la velocidad angular del sistema, para ello usará una orientación deseada que le brindará el bloque de StateFlow.
 
 
-### Controlador
+## Controlador
 
 Para el controlador se ha usado un tipo P, procurando conseguir una respuesta suficientemente eficaz y sin overshoot para conseguir unos giros rápidos y fluidos, sin ser la velocidad demasiado excesiva. Los parámetros de este controlador son los siguiente:
 
@@ -32,7 +30,7 @@ Obteniendo la siguiente respuesta ideal:
 
 Como se puede observar con un controlador tipo P parece suficiente para tener un controlador eficiente, no sería efectivo el uso de un PID, ya que, este se usa principalmente cuando se tienen señales con mucha variación.
 
-### StateFlow
+## StateFlow
 
 En este bloque se buscará seguir una trayectoria deseada, usando para ello un control de velocidad lineal y orientación, el proceso seguido sería al siguiente:
 
