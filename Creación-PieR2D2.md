@@ -16,6 +16,8 @@
 
 1ª Reunión (Cooking)
 
+durante la primera reunión ponemos en común los conocimientos de los expertos y ideamos el esquema eléctrico que posteriormente tenemos que seguir.
+
 <img src="https://github.com/user-attachments/assets/fc044abb-dd32-48dc-bc72-ed79d675490d" alt="WhatsApp Image 2024-09-26 at 20 13 46" width="300">
 <img src="https://github.com/user-attachments/assets/7a637a94-7486-433f-98ce-6dbbe7cc9765" alt="WhatsApp Image 2024-09-26 at 20 13 47" width="300">
 <img src="https://github.com/user-attachments/assets/ee732a34-71b9-4421-b809-c59400830c04" alt="WhatsApp Image 2024-09-26 at 20 13 47 (1)" width="300">
@@ -26,9 +28,13 @@
 
 2ª Reunión (Se vienen cositas)
 
+En esta reunión nos dedicamos principalmente a incorporar las ruedas.
+
 <img src="https://github.com/user-attachments/assets/a59e96c7-4d14-475c-a122-b51b43b68a52" alt="WhatsApp Image 2024-10-09 at 15 56 36" width="300">
 
 3º Reunión (Las primeras vacunas)
+
+En esta reunión nos dedicamos principalmente a acondicionar la caja para posteriormente añadir los componentes electrónicos.
 
 <img src="https://github.com/user-attachments/assets/efe6618f-c385-4799-9133-bcad3585055c" alt="WhatsApp Image 2024-10-13 at 17 49 04" width="300">
 <img src="https://github.com/user-attachments/assets/f446c63b-dcde-4a21-9e2a-bfcf40c23962" alt="WhatsApp Image 2024-10-13 at 17 49 04 (1)" width="300">
@@ -39,5 +45,6 @@
 
 4º Reunión (Los primeros pasos)
 
+En esta reunión nos dedicamos principalmente a completar el esquema eléctrico previamente elaborado, soldando cables y pegando los componentes electrónicos en la caja de nuestro PieroR2D2. Finalmente conseguimos hacer que se mueva en linea recta.
 
 https://github.com/user-attachments/assets/1f379a60-3592-4d58-b825-9a25198ca5fd
