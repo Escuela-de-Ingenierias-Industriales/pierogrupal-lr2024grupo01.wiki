@@ -197,3 +197,48 @@ Parámetros del producto:
 ### Baterías 18650
 
 ![image](https://github.com/user-attachments/assets/430a4054-e221-4c5d-8f23-1ab03e7b9303)
+
+## Estudio de la programación, interrupciones y lecturas de encoders.
+
+Mi parte de la primera tarea consta de encontrar información sobre el encoder y las interrupciones en arduino Mega 2560.
+
+## Datasheet ATmega2560
+[atmega2560.pdf](https://github.com/user-attachments/files/17076035/atmega2560.pdf)
+
+---
+
+## Encoder
+
+### 1. ¿Cómo es su pinout?
+El encoder que manejamos tiene 6 conexiones, como se aprecia en la siguiente imagen:
+
+![image](https://github.com/user-attachments/assets/f0201dda-52b4-483c-af11-a8c471f1b073)
+
+### 2. ¿Cuál es el funcionamiento del sensor?
+El sensor tiene dos sensores de efecto Hall desfasados 90º, lo que permite detectar la dirección de giro. Estos sensores emiten un total de 11 pulsos por vuelta.
+
+### 3. ¿Cómo debe de realizarse la conexión entre el encoder y el Arduino?
+Se deben conectar:
+- La alimentación del encoder a 3.3V o 5V y GND.
+- Las líneas de los sensores de efecto Hall a dos líneas de interrupción externa del Arduino.
+
+---
+
+## Interrupciones en Arduino Mega 2560
+
+### 4. ¿Qué pines de interrupción externa tiene el Arduino?
+- Pin 2 : INT4  
+- Pin 3 : INT5  
+- Pin 18: INT3  
+- Pin 19: INT2  
+- Pin 20: INT1  
+- Pin 21: INT0  
+
+### 5. ¿Cómo se atienden las interrupciones?
+Las interrupciones se atienden mediante polling. En la práctica, la biblioteca de Arduino simplifica considerablemente este trabajo.
+
+### 6. ¿Cómo se trabaja con las interrupciones en Arduino IDE?
+La programación y el manejo de interrupciones están muy simplificados en Arduino IDE. Ejemplo de código:  
+
+![image](https://github.com/user-attachments/assets/fcf8947d-86bc-4596-9a98-6c14f2fbeafa)
+
