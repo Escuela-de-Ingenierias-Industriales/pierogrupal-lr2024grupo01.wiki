@@ -215,7 +215,7 @@ El encoder que manejamos tiene 6 conexiones, como se aprecia en la siguiente ima
 ![image](https://github.com/user-attachments/assets/f0201dda-52b4-483c-af11-a8c471f1b073)
 
 ### 2. ¿Cuál es el funcionamiento del sensor?
-El sensor tiene dos sensores de efecto Hall desfasados 90º, lo que permite detectar la dirección de giro. Estos sensores emiten un total de 11 pulsos por vuelta.
+El sensor tiene dos sensores de efecto Hall desfasados 90º, lo que permite detectar la dirección de giro. Estos sensores emiten un número de pulsos por vuelta.
 
 ### 3. ¿Cómo debe de realizarse la conexión entre el encoder y el Arduino?
 Se deben conectar:
