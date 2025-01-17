@@ -31,7 +31,7 @@ Word
 8. ¿Como crear modelo en simulink?
 
 Word con la información:
-[Arduino 2560 y simulink.docx](https://github.com/user-attachments/files/17075793/Arduino.2560.y.simulink.docx)
+[Arduino 2560 y simulink.docx](https://github.com/user-attachments/files/18454462/Arduino.2560.y.simulink.docx)
 
 ---
 ## Estudio de las partes del robot PIERO: dispositivos y cableado.
