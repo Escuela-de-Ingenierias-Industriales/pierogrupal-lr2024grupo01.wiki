@@ -32,6 +32,10 @@ Una vez explicada la cinemática y el control de velocidad en bucle cerrado de l
 
 Este modelo agrupa todos los subsistemas de forma que para una consigna de velocidad lineal y angular, obtenemos la velocidad de motor izquierdo y derecho objetivo, se controlan con el bloque PieroControladoV y se vuelve otra vez a términos de velocidad lineal y angular para realizar la odometría. Adicionalmente tenemos un último bloque que nos permite visualizar el recorrido en coordenadas X e Y para realizar las simulaciones.
 
+# Funcionamiento (Círculo en 10s):
+
+https://github.com/user-attachments/assets/8ccfc8c8-c5db-40c7-b06b-9dfad72b1abf
+
 ## Trayectoria en velocidad.
 Ahora en vez de tener una única consigna, sustituimos la consigna constante por un escenario en el que tenemos diferentes consigna conforme transcurre el tiempo. Estas señales son en velocidad lineal y angular, por tanto, para hacer una trayectoria en el espacio, hay que calcular cuanto tiempo tiene que tener cada señal de velocidad para recorrer la distancia deseada.
 
