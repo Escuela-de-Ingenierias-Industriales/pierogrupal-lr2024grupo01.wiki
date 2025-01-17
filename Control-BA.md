@@ -41,3 +41,8 @@ Este modelo recibe un escenario como el de la siguiente imagen:
 <img src="https://github.com/user-attachments/assets/2f422ed8-517a-407b-8d7b-b13207c16b42" alt="Escenario rampa motores" width="600">
 
 Este escenario acelera las ruedas progresivamente de 0 a 255 y luego reduce la velocidad y las invierte hasta llegar a -254 para, por último, volver a 0. Estos valores de velocidad en PWM entran en el bloque de [Motores](Piero-esquiva-obstáculos#motores) para que se muevan y entonces el bloque [Medidor de velocidad](Control%20BA#medidor-velocidad) devuelve la velocidad en m/s y se crea un archivo VPWM que contiene una tabla que relaciona los valores de PWM con los valores en m/s. Estos valores son los que se introduce en las look-up tables del apartado de [Control BA](Control%20BA#control-BA).
+
+Vídeo de Funcionamiento BA:
+
+https://github.com/user-attachments/assets/929c762f-18bb-4c7f-b938-aeaf7fcbe67e
+
