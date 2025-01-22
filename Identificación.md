@@ -46,15 +46,14 @@ Una vez tenemos los datos importados correctamente, estimamos funciones de trans
 #### Rueda izquierda
 donde la azul es la función con dos polos y un cero, la verde dos polos sin ceros y la roja un polo sin ceros.
 
-![Imagen de WhatsApp 2025-01-22 a las 19 07 40_1f29257d](https://github.com/user-attachments/assets/c436d9c5-20f0-4ffa-89b4-d6111a118011)
-![Imagen de WhatsApp 2025-01-22 a las 19 08 31_e86cc8b4](https://github.com/user-attachments/assets/c9ee07ab-badb-423a-8d6f-b10befecd71b)
+<img src="https://github.com/user-attachments/assets/c436d9c5-20f0-4ffa-89b4-d6111a118011" alt="21" width="600">
+<img src="https://github.com/user-attachments/assets/c9ee07ab-badb-423a-8d6f-b10befecd71b" alt="21" width="600">
 
 #### Rueda derecha
 donde la rosa es la función con dos polos y un cero, la morado dos polos sin ceros y la azul un polo sin ceros.
 
-![Imagen de WhatsApp 2025-01-22 a las 19 09 12_032e34b3](https://github.com/user-attachments/assets/ce96a30c-65a2-4449-924b-8268488549ff)
-![image](https://github.com/user-attachments/assets/0e5a26d0-aa8c-40cb-a9c8-9bd04dd672ec)
-
+<img src="https://github.com/user-attachments/assets/ce96a30c-65a2-4449-924b-8268488549ff" alt="21" width="600">
+<img src="https://github.com/user-attachments/assets/0e5a26d0-aa8c-40cb-a9c8-9bd04dd672ec" alt="21" width="600">
 
 ### Elección del modelo.
 
