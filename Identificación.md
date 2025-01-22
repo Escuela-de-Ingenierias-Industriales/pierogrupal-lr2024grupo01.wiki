@@ -52,6 +52,9 @@ donde la azul es la función con dos polos y un cero, la verde dos polos sin cer
 #### Rueda derecha
 donde la rosa es la función con dos polos y un cero, la morado dos polos sin ceros y la azul un polo sin ceros.
 
+![Imagen de WhatsApp 2025-01-22 a las 19 09 12_032e34b3](https://github.com/user-attachments/assets/ce96a30c-65a2-4449-924b-8268488549ff)
+![image](https://github.com/user-attachments/assets/0e5a26d0-aa8c-40cb-a9c8-9bd04dd672ec)
+
 
 ### Elección del modelo.
 
