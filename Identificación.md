@@ -43,6 +43,7 @@ Una vez tenemos los datos importados correctamente, estimamos funciones de trans
 <img src="https://github.com/user-attachments/assets/89f49ba0-efb6-4544-b70d-9dc9e389a2e5" alt="21" width="600">
 
 ### Comportamiento de funciones de transferencia
+Se observa el comportamiento de estas funciones en las zonas más relevantes, que son las subidas y las bajadas siguiente una consigna escalonada.
 #### Rueda izquierda
 donde la azul es la función con dos polos y un cero, la verde dos polos sin ceros y la roja un polo sin ceros.
 
