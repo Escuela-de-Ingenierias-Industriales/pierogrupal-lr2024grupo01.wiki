@@ -42,6 +42,17 @@ Una vez tenemos los datos importados correctamente, estimamos funciones de trans
 
 <img src="https://github.com/user-attachments/assets/89f49ba0-efb6-4544-b70d-9dc9e389a2e5" alt="21" width="600">
 
+### Comportamiento de funciones de transferencia
+#### Rueda izquierda
+donde la azul es la función con dos polos y un cero, la verde dos polos sin ceros y la roja un polo sin ceros.
+
+![Imagen de WhatsApp 2025-01-22 a las 19 07 40_1f29257d](https://github.com/user-attachments/assets/c436d9c5-20f0-4ffa-89b4-d6111a118011)
+![Imagen de WhatsApp 2025-01-22 a las 19 08 31_e86cc8b4](https://github.com/user-attachments/assets/c9ee07ab-badb-423a-8d6f-b10befecd71b)
+
+#### Rueda derecha
+donde la rosa es la función con dos polos y un cero, la morado dos polos sin ceros y la azul un polo sin ceros.
+
+
 ### Elección del modelo.
 
 Para elegir el modelo tenemos que llegar a un compromiso entre complejidad y lo buena que es la estimación. En este caso se seleccionarán las funciones con dos polos y ningún cero. Con estas funciones de transferencia crearemos el modelo de los motores en Simulink que emplearemos para simular y sintonizar los controladores. Finalmente generamos el siguiente subsistema, "PieroModel".
