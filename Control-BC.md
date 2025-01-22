@@ -38,5 +38,8 @@ Comprobamos que funciona el control como se esperaba, en este video visualizamos
 Estamos bastante satisfechos con el control y la respuesta obtenida en ambos motores.
 
 
+https://github.com/user-attachments/assets/d761aa9a-57f9-4ac7-8dc5-aeb63a3e3c75
+
+
 https://github.com/user-attachments/assets/182e8c88-cea7-4b63-8799-e7a8add9a7d9
 
