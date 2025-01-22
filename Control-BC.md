@@ -22,7 +22,6 @@ Ahora hacemos tune a los controladores. Estos controladores son discretos, con t
 
 
 <img src="https://github.com/user-attachments/assets/2ec95866-5987-41b9-82c4-c6443d92617b" alt="Parametros control" width="600">
-![Imagen de WhatsApp 2025-01-21 a las 16 15 14_fbe0f286](https://github.com/user-attachments/assets/5024c327-4233-4b67-887f-1cf7d1f85e32)
 
 Nuestros controladores son PI, con las siguientes ganancias, para el motor izquierdo y el derecho respectivamente.
 
